@@ -1,0 +1,2 @@
+Model,Selected max_depth,Accuracy,Precision (macro),Recall (macro),F1-score (macro),Train rows,Validation rows,Test rows
+Decision Tree,4,0.7367231638418079,0.6932523031067485,0.6687361140003744,0.675346109479355,3096,443,885
