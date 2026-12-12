@@ -1,0 +1,5 @@
+,Decision Tree,Random Forest,Difference (RF - DT)
+Accuracy,0.7367,0.7695,0.0328
+Precision (macro),0.6933,0.7212,0.0279
+Recall (macro),0.6687,0.6835,0.0148
+F1-score (macro),0.6753,0.6941,0.0188
