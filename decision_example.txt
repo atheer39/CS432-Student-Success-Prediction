@@ -1,0 +1,7 @@
+Decision path for the first test record
+Curricular units 2nd sem (approved): 6 > 4.5
+Tuition fees up to date: 1 > 0.5
+Curricular units 1st sem (evaluations): 7 <= 8.5
+Curricular units 2nd sem (approved): 6 > 5.5
+Predicted: Graduate
+Actual: Graduate

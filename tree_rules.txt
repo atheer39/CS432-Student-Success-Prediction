@@ -1,0 +1,46 @@
+|--- Curricular units 2nd sem (approved) <= 4.50
+|   |--- Curricular units 2nd sem (approved) <= 1.50
+|   |   |--- Curricular units 1st sem (enrolled) <= 0.50
+|   |   |   |--- Admission grade <= 136.05
+|   |   |   |   |--- class: 0
+|   |   |   |--- Admission grade >  136.05
+|   |   |   |   |--- class: 2
+|   |   |--- Curricular units 1st sem (enrolled) >  0.50
+|   |   |   |--- Mother's occupation <= 116.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- Mother's occupation >  116.50
+|   |   |   |   |--- class: 1
+|   |--- Curricular units 2nd sem (approved) >  1.50
+|   |   |--- Tuition fees up to date <= 0.50
+|   |   |   |--- Admission grade <= 138.35
+|   |   |   |   |--- class: 0
+|   |   |   |--- Admission grade >  138.35
+|   |   |   |   |--- class: 0
+|   |   |--- Tuition fees up to date >  0.50
+|   |   |   |--- Curricular units 2nd sem (approved) <= 3.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- Curricular units 2nd sem (approved) >  3.50
+|   |   |   |   |--- class: 1
+|--- Curricular units 2nd sem (approved) >  4.50
+|   |--- Tuition fees up to date <= 0.50
+|   |   |--- GDP <= 1.90
+|   |   |   |--- Previous qualification (grade) <= 143.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- Previous qualification (grade) >  143.50
+|   |   |   |   |--- class: 2
+|   |   |--- GDP >  1.90
+|   |   |   |--- Curricular units 2nd sem (grade) <= 12.94
+|   |   |   |   |--- class: 0
+|   |   |   |--- Curricular units 2nd sem (grade) >  12.94
+|   |   |   |   |--- class: 1
+|   |--- Tuition fees up to date >  0.50
+|   |   |--- Curricular units 1st sem (evaluations) <= 8.50
+|   |   |   |--- Curricular units 2nd sem (approved) <= 5.50
+|   |   |   |   |--- class: 2
+|   |   |   |--- Curricular units 2nd sem (approved) >  5.50
+|   |   |   |   |--- class: 2
+|   |   |--- Curricular units 1st sem (evaluations) >  8.50
+|   |   |   |--- Curricular units 2nd sem (approved) <= 6.50
+|   |   |   |   |--- class: 2
+|   |   |   |--- Curricular units 2nd sem (approved) >  6.50
+|   |   |   |   |--- class: 2
